@@ -46,7 +46,7 @@ import com.radi0dud3.app.ui.home.HomeViewModel
 import com.radi0dud3.core.model.themeLabel
 
 internal const val PRIVACY_POLICY_URL =
-    "https://alexey-ogorodnikov.github.io/RadioScan/privacy-policy.html"
+    "https://alexey-ogorodnikov.github.io/radi0dud3/privacy-policy.html"
 
 @Composable
 fun SettingsScreen(
